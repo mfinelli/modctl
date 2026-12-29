@@ -37,7 +37,7 @@ jobs:
           go-version-file: go.mod
       - uses: sqlc-dev/setup-sqlc@v5
         with:
-          sqlc-version: 1.31.1
+          sqlc-version: 1.32.0
       - uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
