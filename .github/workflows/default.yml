@@ -24,7 +24,7 @@ jobs:
           go-version-file: go.mod
       - uses: sqlc-dev/setup-sqlc@v5
         with:
-          sqlc-version: 1.31.1
+          sqlc-version: 1.32.0
       - run: go mod download
       - run: "[[ -z $(go fmt ./...) ]]"
       - run: make
@@ -123,7 +123,7 @@ jobs:
           go-version-file: go.mod
       - uses: sqlc-dev/setup-sqlc@v5
         with:
-          sqlc-version: 1.31.1
+          sqlc-version: 1.32.0
       - run: sqlc generate
       - run: go install github.com/google/go-licenses/v2@latest
       - run: ./pkg/builddeb.bash
@@ -186,7 +186,7 @@ jobs:
           go-version-file: go.mod
       - uses: sqlc-dev/setup-sqlc@v5
         with:
-          sqlc-version: 1.31.1
+          sqlc-version: 1.32.0
       - run: sqlc generate
       - run: go install github.com/google/go-licenses/v2@latest
       - run: useradd -m builder
@@ -221,7 +221,7 @@ jobs:
           go-version-file: go.mod
       - uses: sqlc-dev/setup-sqlc@v5
         with:
-          sqlc-version: 1.31.1
+          sqlc-version: 1.32.0
       - uses: crazy-max/ghaction-import-gpg@v7
         with:
           gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
