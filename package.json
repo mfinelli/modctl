@@ -10,6 +10,6 @@
   },
   "devDependencies": {
     "realfavicon": "^0.9.3",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.177.0"
   }
 }
